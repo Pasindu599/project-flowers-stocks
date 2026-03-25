@@ -1,0 +1,9 @@
+*.o
+
+flowers_stocks
+
+execution_rep.csv
+
+.vscode/
+
+.DS_Store
